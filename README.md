@@ -8,9 +8,6 @@ This project uses LSTM (Long Short-Term Memory) neural networks in R to predict 
 - TensorFlow
 - Quantmod
 
-## 📈 Demo Output
-
-![prediction plot](screenshot.png)
 
 ## 🧠 Model
 The model is trained using 60 timesteps and consists of stacked LSTM layers with dense output.
